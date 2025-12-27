@@ -1,0 +1,182 @@
+*{
+    margin: .3px;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #0d1117;
+    text-align: center;
+    color: white;
+}
+body::-webkit-scrollbar {
+    display: none;
+}
+
+.sect span{
+    color: #e60202;
+}
+.sect h2{
+    color: #025de6;
+    font-size: 2.5rem;
+}
+.sect p{
+    font-size: 1rem;
+    font-weight: bold;
+}
+.sect img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 10px;
+}
+.sect div{
+    max-width: 400px;
+    margin: 30px auto;
+    padding: 20px;
+    border-radius: 10px;
+    background-color: #21262d;
+    color: #fff;
+}
+.sect i{
+    text-decoration: underline;
+}
+.secti span{
+    color: #e60202;
+}
+.secti h2{
+    color: #025de6;
+    font-size: 2rem;
+}
+
+.container{
+    max-width: 1800px;
+    padding: 3%;
+    margin: 0 auto;
+}
+
+.contact div{
+    max-width: 400px;
+    background-color: #21262d;
+    margin: 20px auto;
+    border-radius: 10px;
+    padding: 20px;
+}
+.contact div ul{
+    list-style: none;
+}
+.contact div ul li{
+    display: inline-flex;
+    padding: 10px;
+}
+.contact div ul li a{
+    text-decoration: none;
+    color: #fff;
+}
+.contact div ul li a i{
+    font-size: 2rem;
+    font-weight: bolder;
+    margin: 0 10px;
+    color: #fff;
+    transition: .5s;
+}
+.contact div ul li a i:hover{
+    color: #007bff;
+}
+
+nav{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+nav .logo{
+    font-style: italic;
+    font-size: 49px;
+    font-weight: bold;
+    cursor: pointer;
+    color: white;
+}
+/* .logo .span{
+    color: #025de6;
+}
+.logo .spam{
+    color: #e60202;
+} */
+nav ul{
+    list-style: none;
+}
+
+nav ul li{
+    display: inline-flex;
+}
+
+nav ul li a{
+    padding: 8px 16px;
+    text-decoration: none;
+    color: white;
+    font-size: 1.4rem;
+    cursor: pointer;
+    border-radius: 4px;
+}
+.menu-btn{
+    position: absolute;
+    top: 30px;
+    right: 30px;
+    cursor: pointer;
+    font-size: 2rem;
+    height: 40px;
+    width: 40px;
+}
+
+.li-a.activo{
+    border:2px solid #025de6;
+}
+
+footer{
+    margin: 20px;
+}
+footer p{
+    color: #025de6;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+/* Parte da ilustração dos projetos */
+.projects{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.box{
+    background: #21262d;
+    padding: 20px;
+    width: 250px;
+    transition: .3s;
+    cursor: pointer;
+    border-radius: 7px;
+}
+.box:hover{
+    transform: scale(1.05);
+    background: #30363d;
+}
+.box a{
+    color: #0a47a1;
+}
+
+/* Responsividade */
+@media only screen and (max-width: 850px){
+    .navbar{
+        display: block;
+    }
+    .sect div{
+    max-width: 400px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: #0f131a;
+    color: #fff;
+}
+} 
