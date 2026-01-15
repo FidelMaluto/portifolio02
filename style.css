@@ -1,5 +1,5 @@
 *{
-    margin: .3px;
+    margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
@@ -154,14 +154,14 @@ footer p{
 .box{
     background: #21262d;
     padding: 20px;
-    width: 250px;
+    width: 300px;
     transition: .3s;
     cursor: pointer;
     border-radius: 7px;
 }
 .box:hover{
     transform: scale(1.05);
-    background: #30363d;
+    background: #07090a;
 }
 .box a{
     color: #0a47a1;
