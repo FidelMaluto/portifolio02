@@ -71,13 +71,13 @@ body::-webkit-scrollbar {
 }
 .contact div ul li a{
     text-decoration: none;
-    color: #fff;
+    color: #007bff;
 }
 .contact div ul li a i{
     font-size: 2rem;
     font-weight: bolder;
     margin: 0 10px;
-    color: #fff;
+    color: #007bff;
     transition: .5s;
 }
 .contact div ul li a i:hover{

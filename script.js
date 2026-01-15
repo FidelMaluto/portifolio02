@@ -12,4 +12,12 @@ items.forEach(item => {
         items.forEach(i => i.classList.remove('activo')); // Removendo dos outros
         item.classList.add('activo'); // Ativando no clicado
     });
-})
+});
+
+// HORAS
+
+setInterval(
+    () => (time.innerText = new Date().
+toLocaleTimeString('pt-AO', {hour12: true})),
+1000
+);
